@@ -7,7 +7,7 @@
 
 A collection of small web apps I built with **plain HTML, CSS and vanilla JavaScript**. No frameworks, no libraries. Each one taught me a different piece of front-end development: DOM manipulation, events, timers and saving data in the browser.
 
-🌐 **Live demo:** [abdullahaljubayer-101.github.io/javascript_project](https://abdullahaljubayer-101.github.io/javascript_project/)
+🌐 **Live demo:** [abdullahaljubayer-101.github.io/javascript-mini-projects](https://abdullahaljubayer-101.github.io/javascript-mini-projects/)
 
 ---
 
@@ -30,15 +30,15 @@ All of them are linked from the home page (`index.html`). A few tiles on the hom
 No build step needed. Just clone and open the home page:
 
 ```bash
-git clone https://github.com/abdullahaljubayer-101/javascript_project.git
-cd javascript_project
+git clone https://github.com/abdullahaljubayer-101/javascript-mini-projects.git
+cd javascript-mini-projects
 open index.html   # or double-click it
 ```
 
 ## 📁 Structure
 
 ```text
-javascript_project/
+javascript-mini-projects/
 ├── index.html        # Home page with links to every project
 ├── Calculator/
 ├── DiscoDancer/
