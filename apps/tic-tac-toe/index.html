@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe | Abdullah Al Jubayer</title>
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../assets/base.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a href="../../index.html">← All projects</a>
+      <h1>Tic Tac Toe</h1>
+    </header>
+
+    <main class="card">
+      <form id="setup">
+        <label for="nameX">Player X</label>
+        <input id="nameX" class="field" maxlength="20" autocomplete="off" />
+        <label for="nameO">Player O</label>
+        <input id="nameO" class="field" maxlength="20" autocomplete="off" />
+        <p id="problem" class="message bad" aria-live="polite"></p>
+        <button class="button">Start</button>
+      </form>
+      <section id="game" hidden>
+        <p class="score"><span id="scoreX"></span><span id="scoreO"></span></p>
+        <p id="status" class="status" aria-live="polite"></p>
+        <div id="board" class="board"></div>
+        <div class="row center">
+          <button id="again" class="button" hidden>Play again</button>
+          <button id="end" class="button">End game</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="../../assets/storage.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

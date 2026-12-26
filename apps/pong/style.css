@@ -1,0 +1,32 @@
+.card {
+  width: min(720px, calc(100% - 40px));
+}
+
+.table {
+  display: block;
+  width: 100%;
+  border: var(--line);
+  border-radius: 10px;
+  background: var(--ink);
+  touch-action: none;
+}
+
+.status {
+  min-height: 30px;
+  margin: 12px 0;
+  font-size: 20px;
+  text-align: center;
+}
+
+.center {
+  justify-content: center;
+}
+
+.center .mode {
+  flex: none;
+}
+
+.hint {
+  margin-top: 16px;
+  text-align: center;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login / Register | Abdullah Al Jubayer</title>
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../assets/base.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a href="../../index.html">← All projects</a>
+      <h1>Login / Register</h1>
+    </header>
+
+    <main class="card">
+      <section id="guest">
+        <div class="tabs" role="group" aria-label="Choose a form">
+          <button id="showLogin" class="button" aria-pressed="true">Log in</button>
+          <button id="showRegister" class="button" aria-pressed="false">Register</button>
+        </div>
+        <form id="form">
+          <label for="username">Username</label>
+          <input id="username" class="field" maxlength="30" autocomplete="username" />
+          <label for="password">Password</label>
+          <input id="password" class="field" type="password" maxlength="100" autocomplete="current-password" />
+          <button id="submit" class="button">Log in</button>
+        </form>
+      </section>
+      <section id="member" hidden>
+        <h2 id="welcome"></h2>
+        <p>You are logged in.</p>
+        <button id="logout" class="button">Log out</button>
+      </section>
+      <p id="message" class="message" aria-live="polite"></p>
+      <hr />
+      <p class="hint">For practice only. Accounts live in this browser, so please don't use a real password.</p>
+      <button id="clear" class="button small">Delete all accounts</button>
+    </main>
+
+    <script src="../../assets/storage.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+.tabs {
+  display: flex;
+  gap: 12px;
+}
+
+.tabs .button {
+  flex: 1;
+}
+
+.tabs .button[aria-pressed="true"] {
+  background: var(--orange);
+}
+
+form {
+  display: grid;
+  gap: 6px;
+  margin-top: 20px;
+}
+
+form .button {
+  margin-top: 14px;
+}
+
+form label:not(:first-child) {
+  margin-top: 8px;
+}
+
+#member .button {
+  margin-top: 14px;
+}
+
+hr {
+  margin: 24px 0 16px;
+  border: 0;
+  border-top: 2px dashed #bbb;
+}
+
+.small {
+  margin-top: 12px;
+  background: var(--pink);
+  font-size: 14px;
+}

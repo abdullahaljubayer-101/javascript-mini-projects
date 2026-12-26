@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stopwatch | Abdullah Al Jubayer</title>
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../assets/base.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a href="../../index.html">← All projects</a>
+      <h1>Stopwatch</h1>
+    </header>
+
+    <main class="card">
+      <p id="title" class="title"></p>
+      <p id="display" class="display">00:00:00.0</p>
+      <div class="row center">
+        <button id="toggle" class="button">Start</button>
+        <button id="reset" class="button">Reset</button>
+      </div>
+      <h2>Projects</h2>
+      <p class="hint">Pick a project and its time is saved separately.</p>
+      <form id="form" class="row">
+        <input id="input" class="field" placeholder="Project name" aria-label="Project name" maxlength="60" autocomplete="off" />
+        <button class="button">Add</button>
+      </form>
+      <ul id="projects" class="projects"></ul>
+    </main>
+
+    <script src="../../assets/storage.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

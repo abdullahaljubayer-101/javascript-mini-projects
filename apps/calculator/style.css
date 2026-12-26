@@ -1,0 +1,54 @@
+.card {
+  width: min(360px, calc(100% - 40px));
+}
+
+.screen {
+  padding: 10px 14px;
+  border: var(--line);
+  border-radius: 10px;
+  background: var(--mint);
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.sum {
+  min-height: 24px;
+  color: #333;
+  font-size: 15px;
+}
+
+.result {
+  min-height: 42px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.key {
+  height: 56px;
+  border: var(--line);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 3px 3px var(--ink);
+  font-size: 21px;
+  cursor: pointer;
+}
+
+.key:active {
+  box-shadow: none;
+  transform: translate(3px, 3px);
+}
+
+.key.symbol {
+  background: var(--blue);
+}
+
+.key.equals {
+  background: var(--yellow);
+}

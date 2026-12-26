@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pong | Abdullah Al Jubayer</title>
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../assets/base.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a href="../../index.html">← All projects</a>
+      <h1>Pong</h1>
+    </header>
+
+    <main class="card">
+      <canvas id="table" class="table" width="640" height="400" aria-label="Pong table"></canvas>
+      <p id="status" class="status" aria-live="polite"></p>
+      <div class="row center">
+        <button id="start" class="button">Start</button>
+        <select id="mode" class="field mode" aria-label="Players">
+          <option value="1">1 player</option>
+          <option value="2">2 players</option>
+        </select>
+      </div>
+      <p class="hint">Left player: W and S. Right player: ↑ and ↓. On a phone, drag on your side of the table. First to 7 wins.</p>
+    </main>
+
+    <script src="../../assets/storage.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

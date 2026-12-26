@@ -1,57 +1,72 @@
 # ⚡ JavaScript Mini Projects
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![GitHub Pages](https://img.shields.io/badge/Live-GitHub%20Pages-222?style=flat-square&logo=github)
+<p>
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-3FB950?style=for-the-badge">
+</p>
 
-A collection of small web apps I built with **plain HTML, CSS and vanilla JavaScript**. No frameworks, no libraries. Each one taught me a different piece of front-end development: DOM manipulation, events, timers and saving data in the browser.
+Eleven small apps and games that run in your browser. I built them with plain HTML, CSS and JavaScript, no frameworks.
 
-🌐 **Live demo:** [abdullahaljubayer-101.github.io/javascript-mini-projects](https://abdullahaljubayer-101.github.io/javascript-mini-projects/)
+### 🔗 [Try them live](https://abdullahaljubayer-101.github.io/javascript-mini-projects/)
 
----
+![Home page with a colorful tile for each app](screenshots/home.png)
 
-## 🧰 The projects
+| | |
+| :---: | :---: |
+| ![Calculator showing (12+3)×4 = 60](screenshots/calculator.png) | ![Weather in Dhaka with the next five days](screenshots/weather.png) |
+| ![Pong table in the middle of a game](screenshots/pong.png) | ![Tic Tac Toe with a winning line marked](screenshots/tic-tac-toe.png) |
 
-| Project | What it does | What I practiced |
-| ------- | ------------ | ---------------- |
-| ✅ **To-Do List** | Add, check off and remove tasks | DOM updates, `localStorage` |
-| 🗒️ **Sticky Notes** | Write quick notes; double-click a note to delete it | Event listeners, `localStorage` |
-| ⏱️ **Stopwatch** | A stopwatch with a list of projects (double-click to remove one) | Timers, `localStorage` |
-| 🧮 **Calculator** | A basic calculator | Handling button input |
-| 🔐 **Login / Register** | Sign up and log in, all in the browser | Forms and simple validation with `localStorage` |
-| ❌⭕ **Tic Tac Toe** | Two-player game with a random first turn and a saved scoreboard | Game logic, state in `localStorage` |
-| 🪩 **Disco Dancer** | The page background flashes random colors | `async`/`await`, random colors |
+## 🧰 The apps
 
-All of them are linked from the home page (`index.html`). A few tiles on the home page (Clock, Weather, Music Player, Pong) are placeholders for apps I haven't built yet. 🚧
+| App | What it does |
+| --- | --- |
+| ✅ **To-Do List** | Add tasks, tick them off, delete them |
+| 🗒️ **Sticky Notes** | Notes that save while you type |
+| 🕒 **Clock** | Hands and digits, for your time and 8 cities |
+| ⏱️ **Stopwatch** | Keeps a separate time for each project |
+| 🧮 **Calculator** | Brackets, decimals, minus numbers, and it works with the keyboard |
+| 🌦️ **Weather** | Weather now and for 5 days, for any city |
+| 🔐 **Login / Register** | Practice accounts that stay in your browser |
+| 🎵 **Music Player** | Plays four old melodies, every note is made with code |
+| ❌ **Tic Tac Toe** | Two players on one screen, with a scoreboard |
+| 🏓 **Pong** | Play against the computer or a friend |
+| 🪩 **Disco Dancer** | Turns the page into a disco, without fast flashing |
 
-## 🚀 Run it locally
+Your tasks, notes and scores are saved only in your own browser.
 
-No build step needed. Just clone and open the home page:
+## 🚀 Run it on your computer
+
+There is nothing to install. Download the code and open `index.html` in your browser.
 
 ```bash
 git clone https://github.com/abdullahaljubayer-101/javascript-mini-projects.git
-cd javascript-mini-projects
-open index.html   # or double-click it
 ```
 
-## 📁 Structure
+## 📂 What's inside
 
 ```text
 javascript-mini-projects/
-├── index.html        # Home page with links to every project
-├── Calculator/
-├── DiscoDancer/
-├── LoginRegister/
-├── StickyNotes/
-├── Stopwatch/
-├── TicTacToe/
-├── ToDoList/
-├── Test/             # Scratch space for trying things out
-└── TestNEM/          # Early Node.js + Express + MongoDB setup (not started yet)
+├── index.html       # home page with all the tiles
+├── apps/            # one folder per app: a page, a style and a script
+├── assets/          # shared style, icon and saving code
+└── screenshots/
 ```
 
-> ⚠️ The Login/Register demo stores data in `localStorage` only. It's for learning, not real authentication.
+## 🧠 What I practiced
+
+- Changing the page with JavaScript and reacting to clicks, keys and touch
+- Saving data in the browser, with each app keeping its own
+- Getting live data from a free weather service, [Open-Meteo](https://open-meteo.com)
+- Drawing a game on a canvas and making sound with the Web Audio API
+
+> [!NOTE]
+> The login app is for learning. Real accounts need a server.
+
+## 📄 License
+
+[MIT](LICENSE). You are free to use, change and share this code.
 
 ---
 

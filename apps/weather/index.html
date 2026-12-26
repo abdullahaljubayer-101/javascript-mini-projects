@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather | Abdullah Al Jubayer</title>
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../assets/base.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a href="../../index.html">← All projects</a>
+      <h1>Weather</h1>
+    </header>
+
+    <main class="card">
+      <form id="form" class="row">
+        <input id="input" class="field" placeholder="City, for example Dhaka" aria-label="City" maxlength="80" autocomplete="off" />
+        <button class="button">Search</button>
+      </form>
+      <p id="message" class="message" aria-live="polite"></p>
+      <section id="now" class="now" hidden>
+        <p id="icon" class="icon" aria-hidden="true"></p>
+        <div>
+          <p id="temperature" class="temperature"></p>
+          <p id="place"></p>
+          <p id="details" class="hint"></p>
+        </div>
+      </section>
+      <ul id="days" class="days"></ul>
+      <p class="hint">Weather data by <a href="https://open-meteo.com/">Open-Meteo</a></p>
+    </main>
+
+    <script src="../../assets/storage.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

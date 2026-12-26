@@ -2,56 +2,91 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <link rel="stylesheet" href="./style.css" />
-
-    <title>Project | Abdullah Al Jubayer</title>
-    <link rel="shortcut icon" href="./images/favicon.svg" type="image/x-icon" />
+    <meta name="description" content="Eleven small apps and games in plain HTML, CSS and JavaScript." />
+    <title>JavaScript Mini Projects | Abdullah Al Jubayer</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./assets/base.css" />
+    <link rel="stylesheet" href="./assets/home.css" />
   </head>
-
   <body>
-    <div class="container">
-      <a href="./ToDoList/index.html" class="btn"
-        ><div class="item item01">To-Do List</div></a
-      >
-      <a href="./StickyNotes/index.html" class="btn"
-        ><div class="item item02">Sticky Notes</div></a
-      >
-      <a href="" class="btn"><div class="item item03">Clock</div></a>
-      <a href="./Stopwatch/index.html" class="btn"
-        ><div class="item item04">Stopwatch</div></a
-      >
-      <a href="./Calculator/index.html" class="btn"
-        ><div class="item item05">Calculator</div></a
-      >
-      <a href="" class="btn"><div class="item item06">Weather</div></a>
-      <a href="./LoginRegister/index.html" class="btn"
-        ><div class="item item07">Login/Register</div></a
-      >
-      <a href="" class="btn"><div class="item item08">Music Player</div></a>
-      <a href="./TicTacToe/index.html" class="btn"
-        ><div class="item item09">Tic Tac Toe</div></a
-      >
-      <a href="" class="btn"><div class="item item010">Pong</div></a>
-      <a href="./DiscoDancer/index.html" class="btn"
-        ><div class="item item010">Disco Dancer</div></a
-      >
-    </div>
+    <header class="intro">
+      <h1>JavaScript Mini Projects</h1>
+      <p>Eleven small apps and games. No frameworks, just HTML, CSS and JavaScript.</p>
+    </header>
 
-    <div class="fte">
-      <p>
-        Copyright © 2023
-        <a
-          href="https://www.facebook.com/imjubii08/"
-          class="credit"
-          target="_blank"
-          >Abdullah Al Jubayer</a
-        >
-      </p>
-    </div>
+    <ul class="tiles">
+      <li>
+        <a class="tile" style="--tile: var(--yellow)" href="./apps/todo-list/index.html">
+          <strong>To-Do List</strong>
+          <span>Add, tick off, delete</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" style="--tile: var(--pink)" href="./apps/sticky-notes/index.html">
+          <strong>Sticky Notes</strong>
+          <span>Notes that save themselves</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" style="--tile: var(--blue)" href="./apps/clock/index.html">
+          <strong>Clock</strong>
+          <span>Hands, digits and 8 cities</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" style="--tile: var(--mint)" href="./apps/stopwatch/index.html">
+          <strong>Stopwatch</strong>
+          <span>Time each project</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" style="--tile: var(--lilac)" href="./apps/calculator/index.html">
+          <strong>Calculator</strong>
+          <span>With brackets and decimals</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" style="--tile: var(--blue)" href="./apps/weather/index.html">
+          <strong>Weather</strong>
+          <span>Any city, next 5 days</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" style="--tile: var(--orange)" href="./apps/login-register/index.html">
+          <strong>Login / Register</strong>
+          <span>Practice accounts</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" style="--tile: var(--pink)" href="./apps/music-player/index.html">
+          <strong>Music Player</strong>
+          <span>Tunes made with code</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" style="--tile: var(--mint)" href="./apps/tic-tac-toe/index.html">
+          <strong>Tic Tac Toe</strong>
+          <span>Two players, one screen</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" style="--tile: var(--yellow)" href="./apps/pong/index.html">
+          <strong>Pong</strong>
+          <span>Beat the computer or a friend</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" style="--tile: var(--lilac)" href="./apps/disco-dancer/index.html">
+          <strong>Disco Dancer</strong>
+          <span>A very colorful page</span>
+        </a>
+      </li>
+    </ul>
 
-    <script src="./script.js"></script>
+    <footer>
+      Made by <a href="https://abdullahaljubayer.com">Abdullah Al Jubayer</a> ·
+      <a href="https://github.com/abdullahaljubayer-101/javascript-mini-projects">Source code</a>
+    </footer>
   </body>
 </html>

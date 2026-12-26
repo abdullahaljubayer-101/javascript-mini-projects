@@ -1,0 +1,39 @@
+.tasks {
+  margin: 20px 0 12px;
+  list-style: none;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 2px dashed #bbb;
+}
+
+.task input {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  accent-color: var(--ink);
+}
+
+.task label {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.task input:checked + label {
+  color: #666;
+  text-decoration: line-through;
+}
+
+.task button {
+  padding: 4px 10px;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  background: var(--pink);
+  font-size: 14px;
+  cursor: pointer;
+}

@@ -1,0 +1,74 @@
+.title {
+  min-height: 27px;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.display {
+  margin-bottom: 16px;
+  font-size: clamp(38px, 11vw, 60px);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.center {
+  justify-content: center;
+}
+
+h2 {
+  margin-top: 28px;
+  font-size: 20px;
+}
+
+form {
+  margin-top: 12px;
+}
+
+.projects {
+  margin-top: 16px;
+  list-style: none;
+}
+
+.projects li {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.projects .pick {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  background: #fff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.projects .pick span:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.projects .pick span:last-child {
+  font-variant-numeric: tabular-nums;
+}
+
+.projects .pick[aria-pressed="true"] {
+  background: var(--mint);
+}
+
+.projects .remove {
+  padding: 4px 10px;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  background: var(--pink);
+  font-size: 14px;
+  cursor: pointer;
+}

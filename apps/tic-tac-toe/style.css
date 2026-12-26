@@ -1,0 +1,59 @@
+.card {
+  width: min(400px, calc(100% - 40px));
+}
+
+form {
+  display: grid;
+  gap: 6px;
+}
+
+.score {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  overflow-wrap: anywhere;
+}
+
+.status {
+  margin: 12px 0;
+  font-size: 20px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 300px;
+  margin: 0 auto 22px;
+}
+
+.square {
+  aspect-ratio: 1;
+  border: var(--line);
+  border-radius: 10px;
+  background: #fff;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.square:not(:disabled):hover {
+  background: var(--sky);
+}
+
+.square:disabled {
+  color: var(--ink);
+  cursor: default;
+}
+
+.square.won {
+  background: var(--yellow);
+}
+
+.center {
+  justify-content: center;
+}

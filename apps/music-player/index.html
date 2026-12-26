@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player | Abdullah Al Jubayer</title>
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../assets/base.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a href="../../index.html">← All projects</a>
+      <h1>Music Player</h1>
+    </header>
+
+    <main class="card">
+      <div id="disc" class="disc" aria-hidden="true"><span></span></div>
+      <h2 id="title"></h2>
+      <p id="composer" class="hint"></p>
+      <input id="seek" class="slider" type="range" min="0" max="1000" value="0" aria-label="Position in the song" />
+      <p class="times"><span id="elapsed">0:00</span><span id="length">0:00</span></p>
+      <div class="row center">
+        <button id="previous" class="button" aria-label="Previous song">⏮</button>
+        <button id="play" class="button play">Play</button>
+        <button id="next" class="button" aria-label="Next song">⏭</button>
+      </div>
+      <label class="volume">Volume <input id="volume" class="slider" type="range" min="0" max="100" /></label>
+      <ol id="songs" class="songs"></ol>
+    </main>
+
+    <script src="../../assets/storage.js"></script>
+    <script src="./songs.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

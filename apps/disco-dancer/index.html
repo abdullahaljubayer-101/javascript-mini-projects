@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Disco Dancer | Abdullah Al Jubayer</title>
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../assets/base.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a href="../../index.html">← All projects</a>
+      <h1>Disco Dancer</h1>
+    </header>
+
+    <main class="card">
+      <p id="dancer" class="dancer" aria-hidden="true">🕺</p>
+      <div class="row center">
+        <button id="toggle" class="button">Start the disco</button>
+      </div>
+      <label class="speed">Speed <input id="speed" type="range" min="0.5" max="3" step="0.5" value="2" /></label>
+      <p class="hint">Warning: the whole page changes color. It stays at 3 changes a second or fewer, because faster flashing can trigger seizures.</p>
+    </main>
+
+    <script src="../../assets/storage.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

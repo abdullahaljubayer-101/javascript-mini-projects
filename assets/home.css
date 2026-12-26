@@ -1,0 +1,60 @@
+.intro {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 56px 24px 8px;
+}
+
+.intro h1 {
+  font-size: clamp(32px, 6vw, 52px);
+  line-height: 1.1;
+}
+
+.intro p {
+  max-width: 48ch;
+  margin-top: 12px;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 26px;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 28px 24px 48px;
+  list-style: none;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 140px;
+  padding: 16px 18px;
+  border: var(--line);
+  border-radius: 12px;
+  background: var(--tile, var(--blue));
+  box-shadow: 5px 5px var(--ink);
+  text-decoration: none;
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+
+.tile:hover {
+  box-shadow: 8px 8px var(--ink);
+  transform: translate(-3px, -3px);
+}
+
+.tile strong {
+  font-size: 21px;
+  line-height: 1.2;
+}
+
+.tile span {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+footer {
+  padding: 0 24px 32px;
+  font-size: 15px;
+  text-align: center;
+}
